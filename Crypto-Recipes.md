@@ -3,6 +3,8 @@ Most of the API is modeled after the WinRT crypto API. If you're familiar with t
 
 In some cases, a .NET Framework API is emulated, which is available under the `PCLCrypto.NetFxCrypto` class.
 
+If it isn't documented here, there's a very good chance it is still available in the library. The documentation below is incomplete.
+
 ##### Create a buffer filled with cryptographically strong random data
     // WinRT-like API
     uint length = 15;
