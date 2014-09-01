@@ -28,3 +28,14 @@ To use crypto APIs with a user-supplied password, you must at least convert the 
     byte[] key = NetFxCrypto.DeriveBytes.GetBytes(password, salt, iterations, keyLengthInBytes);
 
     // A similar technique is possible using WinRT-emulated API via the `WinRTCrypto.KeyDerivationAlgorithmProvider`.
+
+##### Get the MAC for a buffer (HMAC-SHA1, HMAC-SHA256, etc.)
+
+    byte[] keyMaterial;
+    byte[] data;
+    var algorithm = WinRTCrypto.MacAlgorithmProvider.OpenAlgorithm(MacAlgorithm.HmacSha1);
+    CryptographicHash hasher = algorithm.CreateHash(keyMaterial);
+    hasher.Append(data);
+    byte[] mac = hasher.GetValueAndReset();
+    string macBase64 = Convert.ToBase64String(mac);
+
