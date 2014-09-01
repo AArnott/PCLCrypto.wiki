@@ -29,6 +29,13 @@ To use crypto APIs with a user-supplied password, you must at least convert the 
 
     // A similar technique is possible using WinRT-emulated API via the `WinRTCrypto.KeyDerivationAlgorithmProvider`.
 
+##### Get the hash for a buffer (SHA1, SHA256, etc.)
+
+    byte[] data;
+    var hasher = WinRTCrypto.HashAlgorithmProvider.OpenAlgorithm(HashAlgorithm.Sha1);
+    byte[] hash = hasher.HashData(data);
+    string hashBase64 = Convert.ToBase64String(hash);
+
 ##### Get the MAC for a buffer (HMAC-SHA1, HMAC-SHA256, etc.)
 
     byte[] keyMaterial;
@@ -38,4 +45,3 @@ To use crypto APIs with a user-supplied password, you must at least convert the 
     hasher.Append(data);
     byte[] mac = hasher.GetValueAndReset();
     string macBase64 = Convert.ToBase64String(mac);
-
