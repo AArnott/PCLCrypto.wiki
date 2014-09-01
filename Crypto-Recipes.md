@@ -16,3 +16,13 @@ In some cases, a .NET Framework API is emulated, which is available under the `P
     uint random = WinRTCrypto.CryptographicBuffer.GenerateRandomNumber();
     uint randomFrom0To15 = WinRTCrypto.CryptographicBuffer.GenerateRandomNumber() % 16;
 
+##### Derive a symmetric key from a password
+To use crypto APIs with a user-supplied password, you must at least convert the password into a byte buffer. But it's more secure to run it through a key derivation algorithm, using this technique:
+
+    string password; // comes in from the user.
+    byte[] salt; // best initialized to a unique value for each user, and stored with the user record
+    int iterations = 5000; // higher makes brute force attacks more expensive
+    int keyLengthInBytes;
+    byte[] key = NetFxCrypto.DeriveBytes.GetBytes(password, salt, iterations, keyLengthInBytes);
+
+    // A similar technique is possible using WinRT-emulated API via the `WinRTCrypto.KeyDerivationAlgorithmProvider`.
