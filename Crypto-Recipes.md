@@ -2,7 +2,7 @@ If it isn't documented here, there's a very good chance it is still available in
 
 A couple of very common mistakes made by would-be cryptographers:
 
-1. Using a key that is not one of the allowed sizes. [[What are the allowed sizes?|Legal-KeySizes]]
+1. Using a key that is not one of the allowed sizes. [[What are the allowed sizes?|Legal-Key-Sizes]]
 
 2. Picking an algorithm that does not include padding and then not supplying data that exactly fills a cipher block. [[Which algorithms include padding?|Padding]]
 
