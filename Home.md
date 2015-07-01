@@ -5,7 +5,7 @@ In some cases, a .NET Framework API is emulated, which is available under the `P
 
 API documentation: [[C# recipes|Crypto-Recipes]]
 
-## Not enough documentation? Are you getting frustrated?
+### Not enough documentation? Are you getting frustrated?
 
 Crypto is hard to ramp up to. If your code isn't "just right" you often get useless or (worse) misleading error messages from the crypto APIs. The docs you find in this wiki are not meant to be complete copy-and-paste samples. They are only meant to illustrate what is unique about calling crypto when using this library. To learn how to write crypto code (pick algorithms, key sizes, store keys safely, and general security guidance), *look elsewhere*. There are many web sites that offer guidance and documentation for how to make these decisions. 
 
