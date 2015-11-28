@@ -3,8 +3,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Symmetric encryption algorithms
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | AES
 | DES
 | 3DES
@@ -13,8 +13,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ### Block modes
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | CBC
 | ECB
 | CCM
@@ -22,16 +22,16 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ### Padding
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | None
 | PKCS7
 | Zeros
 
 ## Asymmetric encryption algorithms
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | DSA
 | ECDSA
 | RSA
@@ -43,8 +43,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 #### Private keys
 
-| Format | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | PKCS8 Raw Private Key info
 | PKCS1 RSA
 | BCrypt
@@ -52,8 +52,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 #### Public keys
 
-| Format | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | X.509 Subject Public Key Info
 | PKCS1 RSA
 | BCrypt
@@ -61,16 +61,16 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Key derivation algorithms
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | Pbkdf2
 | Sp800108CtrHmac
 | Sp80056aConcat
 
 ## Hash algorithms
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | MD5
 | SHA-1
 | SHA-256
@@ -79,8 +79,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## MAC algorithms
 
-| Algorithm | wp80 | wpa81 | win80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | 
+| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --- | --- | --- | --- | --- | --- | --- |
 | AES-CMAC
 | HMAC-MD5
 | HMAC-SHA1
@@ -89,6 +89,15 @@ The tables below serve as a guide so you can predict what you can expect to work
 | HMAC-SHA512
 
 ## Legend
+
+| TxM | Platform
+| --- | --- |
+| net45 | .NET Framework 4.5 (Windows desktop apps)
+| win80 | Windows Store app (WinRT and UWP)
+| wpa81 | Windows Phone 8.1 (AppX)
+| wp80 | Windows Phone 8.0 (Silverlight)
+| monotouch/ios | Xamarin.iOS and MonoTouch
+| android | Xamarin.Android
 
 | Symbol | Explanation
 | --- | --- |
