@@ -17,8 +17,8 @@ The tables below serve as a guide so you can predict what you can expect to work
 | --- | --- | --- | --- | --- | --- | --- |
 | CBC
 | ECB
-| CCM
-| GCM
+| CCM | | :black_medium_small_square:
+| GCM | | :black_medium_small_square:
 
 ### Padding
 
