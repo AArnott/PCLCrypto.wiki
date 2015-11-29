@@ -3,47 +3,54 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Symmetric encryption algorithms
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| AES
-| DES
-| 3DES
-| RC2
+| Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --- | --- | --- | --- | --- |
+| AES       | :ballot_box_with_check:
+| DES       | :ballot_box_with_check:
+| 3DES      | :ballot_box_with_check:
+| RC2       | :ballot_box_with_check:
 | RC4
 
 ### Block modes
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| CBC
-| ECB
+| Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --- | --- | --- | --- | --- |
+| CBC       | :ballot_box_with_check:
+| ECB       | :ballot_box_with_check:
 | CCM | | :black_medium_small_square:
 | GCM | | :black_medium_small_square:
 
 ### Padding
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| None
-| PKCS7
-| Zeros
+| Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --- | --- | --- | --- | --- |
+| None      | :ballot_box_with_check:
+| PKCS7     | :ballot_box_with_check:
+| Zeros     | :ballot_box_with_check:
 
 ## Asymmetric encryption algorithms
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | DSA
 | ECDSA
-| RSA
-| RSA-OAEP
 | RSASign
 | RsaSignPss
+
+## Key exchange
+
+| Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --- | --- | --- | --- | --- |
+| RSA       | :ballot_box_with_check:
+| RSA-OAEP
+| ECDH
+| DH
 
 ### Key serialization formats
 
 #### Private keys
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | PKCS8 Raw Private Key info
 | PKCS1 RSA
@@ -52,7 +59,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 #### Public keys
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | X.509 Subject Public Key Info
 | PKCS1 RSA
@@ -61,7 +68,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Key derivation algorithms
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | Pbkdf2
 | Sp800108CtrHmac
@@ -69,7 +76,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Hash algorithms
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | MD5
 | SHA-1
@@ -79,7 +86,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## MAC algorithms
 
-| Algorithm | net45 | win80 | wpa81 | wp80 | monotouch/ios | android
+| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
 | --- | --- | --- | --- | --- | --- | --- |
 | AES-CMAC
 | HMAC-MD5
@@ -92,7 +99,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 | TxM | Platform
 | --- | --- |
-| net45 | .NET Framework 4.5 (Windows desktop apps)
+| desktop | .NET Framework 4.5 (Windows desktop apps)
 | win80 | Windows Store app (WinRT and UWP)
 | wpa81 | Windows Phone 8.1 (AppX)
 | wp80 | Windows Phone 8.0 (Silverlight)
