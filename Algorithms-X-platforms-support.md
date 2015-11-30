@@ -32,19 +32,19 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Asymmetric encryption algorithms
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
+| Algorithm  | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| ---------- | ----------------------- | --- | --- | --- | --- | --- |
 | DSA
-| ECDSA
-| RSASign
-| RsaSignPss
+| ECDSA      | :ballot_box_with_check:
+| RSASign    | :ballot_box_with_check:
+| RsaSignPss | :ballot_box_with_check:
 
 ## Key exchange
 
 | Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
 | --------- | ----------------------- | --- | --- | --- | --- | --- |
 | RSA       | :ballot_box_with_check:
-| RSA-OAEP
+| RSA-OAEP  | :ballot_box_with_check:
 | ECDH
 | DH
 
@@ -78,13 +78,13 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Hash algorithms
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| MD5
-| SHA-1
-| SHA-256
-| SHA-384
-| SHA-512
+| Algorithm | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --- | --- | --- | --- | --- |
+| MD5       | :ballot_box_with_check:
+| SHA-1     | :ballot_box_with_check:
+| SHA-256   | :ballot_box_with_check:
+| SHA-384   | :ballot_box_with_check:
+| SHA-512   | :ballot_box_with_check:
 
 ## MAC algorithms
 
