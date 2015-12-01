@@ -52,29 +52,29 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 #### Private keys
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| PKCS8 Raw Private Key info
-| PKCS1 RSA
-| BCrypt
-| CAPI1
+| Algorithm                  | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| -------------------------- | ----------------------- | --- | --- | --- | --- | --- |
+| PKCS8 Raw Private Key info | :ballot_box_with_check:
+| PKCS1 RSA                  | :ballot_box_with_check:
+| BCrypt                     | :black_medium_small_square:
+| CAPI1                      | :ballot_box_with_check:
 
 #### Public keys
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| X.509 Subject Public Key Info
-| PKCS1 RSA
-| BCrypt
-| CAPI1
+| Algorithm                     | desktop                    | win80 | wpa81 | wp80 | monotouch/ios | android
+| ----------------------------- | -------------------------- | --- | --- | --- | --- | --- |
+| X.509 Subject Public Key Info | :ballot_box_with_check:
+| PKCS1 RSA                     | :ballot_box_with_check:
+| BCrypt                        | :black_medium_small_square:
+| CAPI1                         | :ballot_box_with_check:
 
 ## Key derivation algorithms
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| Pbkdf2
-| Sp800108CtrHmac
-| Sp80056aConcat
+| Algorithm       | desktop                     | win80 | wpa81 | wp80 | monotouch/ios | android
+| --------------- | --------------------------- | --- | --- | --- | --- | --- |
+| Pbkdf2          | :black_medium_small_square:
+| Sp800108CtrHmac | :black_medium_small_square:
+| Sp80056aConcat  | :black_medium_small_square:
 
 ## Hash algorithms
 
@@ -88,25 +88,25 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## MAC algorithms
 
-| Algorithm | desktop | win80 | wpa81 | wp80 | monotouch/ios | android
-| --- | --- | --- | --- | --- | --- | --- |
-| AES-CMAC
-| HMAC-MD5
-| HMAC-SHA1
-| HMAC-SHA256
-| HMAC-SHA384
-| HMAC-SHA512
+| Algorithm   | desktop                 | win80 | wpa81 | wp80 | monotouch/ios | android
+| ----------- | ----------------------- | --- | --- | --- | --- | --- |
+| AES-CMAC    | 
+| HMAC-MD5    | :ballot_box_with_check:
+| HMAC-SHA1   | :ballot_box_with_check:
+| HMAC-SHA256 | :ballot_box_with_check:
+| HMAC-SHA384 | :ballot_box_with_check:
+| HMAC-SHA512 | :ballot_box_with_check:
 
 ## Legend
 
-| TxM | Platform
-| --- | --- |
-| desktop | .NET Framework 4.5 (Windows desktop apps)
-| win80 | Windows Store app (WinRT and UWP)
-| wpa81 | Windows Phone 8.1 (AppX)
-| wp80 | Windows Phone 8.0 (Silverlight)
+| TxM           | Platform
+| ------------- | -------- |
+| desktop       | .NET Framework 4.5 (Windows desktop apps)
+| win80         | Windows Store app (WinRT and UWP)
+| wpa81         | Windows Phone 8.1 (AppX)
+| wp80          | Windows Phone 8.0 (Silverlight)
 | monotouch/ios | Xamarin.iOS and MonoTouch
-| android | Xamarin.Android
+| android       | Xamarin.Android
 
 | Symbol | Explanation
 | --- | --- |
