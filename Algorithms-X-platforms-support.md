@@ -1,7 +1,7 @@
 PCLCrypto does not implement cryptography. It merely exposes cryptography that is in the underlying platform in a common PCL-compatible API. The API may allow calling into crypto functions or algorithms that are not available on an individual platform that you run on, in which case you may get a `NotSupportedException` at runtime.
 The tables below serve as a guide so you can predict what you can expect to work:
 
-** NOTE: This page is under construction and grossly incomplete. Many things are supported that are not on this table yet. **
+** NOTE: This page is under construction and still somewhat incomplete. **
 
 ## Symmetric encryption algorithms
 
