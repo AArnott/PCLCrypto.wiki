@@ -26,9 +26,9 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 | Algorithm | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
 | --------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
-| None      | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| None      | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :no_entry: 
 | PKCS7     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
-| Zeros     | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check: | :ballot_box_with_check: 
+| Zeros     | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check: | :no_entry: 
 
 ## Asymmetric signing algorithms
 
