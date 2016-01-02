@@ -28,7 +28,7 @@ The tables below serve as a guide so you can predict what you can expect to work
 | --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
 | None      | :ballot_box_with_check: | :ballot_box_with_check:
 | PKCS7     | :ballot_box_with_check: | :ballot_box_with_check:
-| Zeros     | :ballot_box_with_check: | :ballot_box_with_check:
+| Zeros     | :ballot_box_with_check: | :white_check_mark:
 
 ## Asymmetric signing algorithms
 
