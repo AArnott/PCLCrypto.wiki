@@ -7,10 +7,10 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 | Algorithm | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
 | --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| AES       | :ballot_box_with_check: | :ballot_box_with_check:
-| DES       | :ballot_box_with_check: | :ballot_box_with_check:
-| 3DES      | :ballot_box_with_check: | :ballot_box_with_check:
-| RC2       | :ballot_box_with_check: | :ballot_box_with_check:
+| AES       | :ballot_box_with_check: | :white_check_mark:
+| DES       | :ballot_box_with_check: | :white_check_mark:
+| 3DES      | :ballot_box_with_check: | :white_check_mark:
+| RC2       | :ballot_box_with_check: | :white_check_mark:
 | RC4       |                         | :ballot_box_with_check:
 
 ### Block modes
