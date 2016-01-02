@@ -5,46 +5,46 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 ## Symmetric encryption algorithms
 
-| Algorithm | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| AES       | :ballot_box_with_check: | :white_check_mark:
-| DES       | :ballot_box_with_check: | :white_check_mark:
-| 3DES      | :ballot_box_with_check: | :white_check_mark:
-| RC2       | :ballot_box_with_check: | :white_check_mark:
-| RC4       |                         | :ballot_box_with_check:
+| Algorithm | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| --------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| AES       | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check: 
+| DES       | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check:
+| 3DES      | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check:
+| RC2       | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check:
+| RC4       |                         | :ballot_box_with_check: | :ballot_box_with_check:
 
 ### Block modes
 
-| Algorithm | desktop                 | win80                       | wpa81 | wp80 | monotouch/ios | android
-| --------- | ----------------------- | --------------------------- | --- | --- | --- | --- |
-| CBC       | :ballot_box_with_check: | :ballot_box_with_check:
-| ECB       | :ballot_box_with_check: | :ballot_box_with_check:
+| Algorithm | desktop                 | win80                       | wpa81                   | wp80 | monotouch/ios | android
+| --------- | ----------------------- | --------------------------- | ----------------------- | --- | --- | --- |
+| CBC       | :ballot_box_with_check: | :ballot_box_with_check:     | :ballot_box_with_check:
+| ECB       | :ballot_box_with_check: | :ballot_box_with_check:     | :ballot_box_with_check:
 | CCM       |                         | :black_medium_small_square:
 | GCM       |                         | :black_medium_small_square:
 
 ### Padding
 
-| Algorithm | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| None      | :ballot_box_with_check: | :ballot_box_with_check:
-| PKCS7     | :ballot_box_with_check: | :ballot_box_with_check:
-| Zeros     | :ballot_box_with_check: | :white_check_mark:
+| Algorithm | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| --------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| None      | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| PKCS7     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| Zeros     | :ballot_box_with_check: | :white_check_mark:      | :ballot_box_with_check:
 
 ## Asymmetric signing algorithms
 
-| Algorithm  | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| ---------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| DSA        |                         | :ballot_box_with_check:
-| ECDSA      | :ballot_box_with_check: | :ballot_box_with_check:
-| RSASign    | :ballot_box_with_check: | :ballot_box_with_check:
-| RsaSignPss | :ballot_box_with_check: | :ballot_box_with_check:
+| Algorithm  | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| ---------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| DSA        |                         | :ballot_box_with_check: | :ballot_box_with_check:
+| ECDSA      | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| RSASign    | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| RsaSignPss | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## Key exchange
 
-| Algorithm | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| RSA       | :ballot_box_with_check: | :ballot_box_with_check:
-| RSA-OAEP  | :ballot_box_with_check: | :ballot_box_with_check:
+| Algorithm | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| --------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| RSA       | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| RSA-OAEP  | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 | ECDH
 | DH
 
@@ -52,50 +52,50 @@ The tables below serve as a guide so you can predict what you can expect to work
 
 #### Private keys
 
-| Algorithm                  | desktop                     | win80                   | wpa81 | wp80 | monotouch/ios | android
-| -------------------------- | --------------------------- | ----------------------- | --- | --- | --- | --- |
-| PKCS8 Raw Private Key info | :ballot_box_with_check:     | :ballot_box_with_check:
-| PKCS1 RSA                  | :ballot_box_with_check:     | :ballot_box_with_check:
-| BCrypt                     | :black_medium_small_square: | :ballot_box_with_check:
-| CAPI1                      | :ballot_box_with_check:     | :ballot_box_with_check:
+| Algorithm                  | desktop                     | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| -------------------------- | --------------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| PKCS8 Raw Private Key info | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
+| PKCS1 RSA                  | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
+| BCrypt                     | :black_medium_small_square: | :ballot_box_with_check: | :ballot_box_with_check:
+| CAPI1                      | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
 
 #### Public keys
 
-| Algorithm                     | desktop                     | win80                   | wpa81 | wp80 | monotouch/ios | android
-| ----------------------------- | --------------------------- | ----------------------- | --- | --- | --- | --- |
-| X.509 Subject Public Key Info | :ballot_box_with_check:     | :ballot_box_with_check:
-| PKCS1 RSA                     | :ballot_box_with_check:     | :ballot_box_with_check:
-| BCrypt                        | :black_medium_small_square: | :ballot_box_with_check:
-| CAPI1                         | :ballot_box_with_check:     | :ballot_box_with_check:
+| Algorithm                     | desktop                     | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| ----------------------------- | --------------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| X.509 Subject Public Key Info | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
+| PKCS1 RSA                     | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
+| BCrypt                        | :black_medium_small_square: | :ballot_box_with_check: | :ballot_box_with_check:
+| CAPI1                         | :ballot_box_with_check:     | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## Key derivation algorithms
 
-| Algorithm       | desktop                     | win80                   | wpa81 | wp80 | monotouch/ios | android
-| --------------- | --------------------------- | ----------------------- | --- | --- | --- | --- |
-| Pbkdf2          | :black_medium_small_square: | :ballot_box_with_check:
-| Sp800108CtrHmac | :black_medium_small_square: | :ballot_box_with_check:
-| Sp80056aConcat  | :black_medium_small_square: | :ballot_box_with_check:
+| Algorithm       | desktop                     | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| --------------- | --------------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| Pbkdf2          | :black_medium_small_square: | :ballot_box_with_check: | :ballot_box_with_check:
+| Sp800108CtrHmac | :black_medium_small_square: | :ballot_box_with_check: | :ballot_box_with_check:
+| Sp80056aConcat  | :black_medium_small_square: | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## Hash algorithms
 
-| Algorithm | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| --------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| MD5       | :ballot_box_with_check: | :ballot_box_with_check:
-| SHA-1     | :ballot_box_with_check: | :ballot_box_with_check:
-| SHA-256   | :ballot_box_with_check: | :ballot_box_with_check:
-| SHA-384   | :ballot_box_with_check: | :ballot_box_with_check:
-| SHA-512   | :ballot_box_with_check: | :ballot_box_with_check:
+| Algorithm | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| --------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| MD5       | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| SHA-1     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| SHA-256   | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| SHA-384   | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| SHA-512   | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## MAC algorithms
 
-| Algorithm   | desktop                 | win80                   | wpa81 | wp80 | monotouch/ios | android
-| ----------- | ----------------------- | ----------------------- | --- | --- | --- | --- |
-| AES-CMAC    |                         | :ballot_box_with_check:
-| HMAC-MD5    | :ballot_box_with_check: | :ballot_box_with_check:
-| HMAC-SHA1   | :ballot_box_with_check: | :ballot_box_with_check:
-| HMAC-SHA256 | :ballot_box_with_check: | :ballot_box_with_check:
-| HMAC-SHA384 | :ballot_box_with_check: | :ballot_box_with_check:
-| HMAC-SHA512 | :ballot_box_with_check: | :ballot_box_with_check:
+| Algorithm   | desktop                 | win80                   | wpa81                   | wp80 | monotouch/ios | android
+| ----------- | ----------------------- | ----------------------- | ----------------------- | --- | --- | --- |
+| AES-CMAC    |                         | :ballot_box_with_check: | :ballot_box_with_check:
+| HMAC-MD5    | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| HMAC-SHA1   | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| HMAC-SHA256 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| HMAC-SHA384 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
+| HMAC-SHA512 | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## Legend
 
