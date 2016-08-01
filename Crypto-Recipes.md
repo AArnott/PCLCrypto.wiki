@@ -53,7 +53,14 @@ To use crypto APIs with a user-supplied password, you must at least convert the 
     byte[] data;
     var provider = WinRTCrypto.SymmetricKeyAlgorithmProvider.OpenAlgorithm(SymmetricAlgorithm.AesCbcPkcs7);
     var key = provider.CreateSymmetricKey(keyMaterial);
-    byte[] iv = null; // this is optional, but must be the same for both encrypting and decrypting
+
+    // The IV may be null, but supplying a random IV increases security.
+    // The IV is not a secret like the key is.
+    // You can transmit the IV (w/o encryption) alongside the ciphertext.
+    var iv = WinRTCrypto.CryptographicBuffer.GenerateRandom(provider.BlockLength);
+
     byte[] cipherText = WinRTCrypto.CryptographicEngine.Encrypt(key, data, iv);
+
+    // When decrypting, use the same IV that was passed to encrypt.
     byte[] plainText = WinRTCrypto.CryptographicEngine.Decrypt(key, cipherText, iv);
     
