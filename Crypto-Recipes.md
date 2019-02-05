@@ -63,4 +63,44 @@ To use crypto APIs with a user-supplied password, you must at least convert the 
 
     // When decrypting, use the same IV that was passed to encrypt.
     byte[] plainText = WinRTCrypto.CryptographicEngine.Decrypt(key, cipherText, iv);
-    
+
+##### Encrypt/decrypt a file
+
+This method will perform encrypt or decrypt a file, depending on its arguments:
+
+```cs
+static async Task CryptoTransformFileAsync(string sourcePath, string destinationPath, ICryptoTransform[] transforms, CancellationToken cancellationToken = default)
+{
+    const int BufferSize = 4096;
+    using (var sourceStream = new FileStream(sourcePath, FileMode.Open, FileAccess.Read, FileShare.Read, BufferSize, useAsync: true))
+    {
+        using (var destinationStream = new FileStream(destinationPath, FileMode.OpenOrCreate, FileAccess.Write, FileShare.None, BufferSize, useAsync: true))
+        {
+            using (var cryptoStream = CryptoStream.WriteTo(destinationStream, transforms))
+            {
+                await sourceStream.CopyToAsync(cryptoStream, BufferSize, cancellationToken);
+                await cryptoStream.FlushAsync(cancellationToken);
+                cryptoStream.FlushFinalBlock();
+            }
+        }
+    }
+}
+```
+The following method calls the above method to encrypt then decrypt a file.
+
+```cs
+private const string beforeFilePath = @"d:\temp\before.txt";
+private const string cipherFilePath = @"d:\temp\cipher.txt";
+private const string afterFilePath = @"d:\temp\after.txt";
+
+static async Task EncryptThenDecryptAsync()
+{
+    ISymmetricKeyAlgorithmProvider aesGcm = WinRTCrypto.SymmetricKeyAlgorithmProvider.OpenAlgorithm(SymmetricAlgorithm.AesCbcPkcs7);
+    byte[] keyMaterial = WinRTCrypto.CryptographicBuffer.GenerateRandom(32);
+    var cryptoKey = aesGcm.CreateSymmetricKey(keyMaterial);
+    var encryptor = new ICryptoTransform[] { WinRTCrypto.CryptographicEngine.CreateEncryptor(cryptoKey) };
+    var decryptor = new ICryptoTransform[] { WinRTCrypto.CryptographicEngine.CreateDecryptor(cryptoKey) };
+    await CryptoTransformFileAsync(beforeFilePath, cipherFilePath, encryptor);
+    await CryptoTransformFileAsync(cipherFilePath, afterFilePath, decryptor);
+}
+```
